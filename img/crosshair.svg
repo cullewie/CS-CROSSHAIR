@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220">
+<rect x="0" y="0" width="320" height="220" rx="14" fill="#4d6670"/><rect x="520" y="0" width="320" height="220" rx="14" fill="#4d6670"/>
+<g shape-rendering="crispEdges"><rect x="130" y="80" width="60" height="60" fill="#000"/><rect x="145" y="95" width="30" height="30" fill="#fff"/><rect x="665" y="65" width="30" height="30" fill="#00ffff"/><rect x="665" y="125" width="30" height="30" fill="#00ffff"/><rect x="635" y="95" width="30" height="30" fill="#00ffff"/><rect x="695" y="95" width="30" height="30" fill="#00ffff"/></g>
+<rect x="355" y="74" width="130" height="44" rx="9" fill="#1c5a6c"/><text x="420" y="102" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#fff">MOUSE5</text>
+<path d="M362 146h116M374 135l-12 11 12 11M466 135l12 11-12 11" fill="none" stroke="#5fb4cd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
