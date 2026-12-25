@@ -15,14 +15,14 @@
 
 CS2 için tek dosyada iki crosshair. Farenin yan tuşu `MOUSE5`, nokta ile artı arasında geçiş yapar.
 
-<p align="center"><img src="img/crosshair.svg" width="840" alt="Yakınlaştırılmış çizim: solda beyaz nokta, sağda camgöbeği artı, arada MOUSE5 tuşu"></p>
+<p align="center"><img src="img/crosshair.webp" width="840" alt="Oyun içi görünüm: solda siyah çizgili beyaz nokta, sağda ortası boş camgöbeği artı, arada MOUSE5 tuşu"></p>
 
 | | Nokta (DOT) | Artı (DONK) |
 |---|---|---|
 | Ne zaman | Oyun açılınca | `MOUSE5`'e basınca, tekrar basınca nokta döner |
 | Şekil | 2 piksellik nokta | 2 × 2 piksellik dört kol, ortası boş |
 | Renk | Beyaz | Camgöbeği |
-| Dış çizgi | Var | Yok |
+| Dış çizgi | Siyah | Yok |
 
 İkisi de statiktir: yürürken veya ateş ederken açılmaz.
 
